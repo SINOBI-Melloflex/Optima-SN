@@ -523,3 +523,13 @@ For technical support, project inquiries, feature discussions or collaboration, 
 </div>
 
 <div align="right"><sub>Admin only: <a href="https://sinobi-melloflex.github.io/Optima-SN-License/admin/">Sign in</a></sub></div>
+
+## Update log - 2026-11-29
+
+- Owner Investment module (direct and due investments, repayment, complete) with an Owner Capital card on the admin dashboard.
+- Payment source choice (cash in hand or owner investment) on Stock In, vendor payments, operational costs and Excel import.
+- Accounting: stock value and profit now use each item's own purchase cost; no-QR (quantity/meter) stock uses per-lot cost.
+- No-QR products: warranty saved at sale, shown on invoices, searchable on the Check page.
+- Dashboard, sales page and CSV exports now include no-QR sales.
+- Excel import: blank payment means due; paid rows require a money source.
+- Safer updates: automatic backup and rollback before every change, stronger warning on Undo.
