@@ -524,7 +524,14 @@ For technical support, project inquiries, feature discussions or collaboration, 
 
 <div align="right"><sub>Admin only: <a href="https://sinobi-melloflex.github.io/Optima-SN-License/admin/">Sign in</a></sub></div>
 
-## Update log - 2026-11-29
+## Update log - 2026-12-08 (version 1.2.0)
+- New payment source on Stock In and Excel import: "From owner warehouse product (adds to Owner investment)". The product value is added to Owner Investment automatically and Cash in hand does not go down.
+- New installer: asks where to install, installs everything needed automatically (no internet needed), and starts OptimaSN.
+- Existing customers: the installer finds the old install and replaces only the program files. Your data is kept. A database backup is saved first in data\backups\pre-upgrade-(date).
+- Includes Accounts, Owner Investment, Returns and Refunds, and quantity (no-QR) stock-in.
+- Installer SHA256 (1.2.0): B0224181AA2B4707FC2A6604D7E917B1E64D752A031A626F23B04BB2DD365CE6
+
+Update log - 2026-11-29
 
 - Owner Investment module (direct and due investments, repayment, complete) with an Owner Capital card on the admin dashboard.
 - Payment source choice (cash in hand or owner investment) on Stock In, vendor payments, operational costs and Excel import.
