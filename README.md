@@ -12,7 +12,7 @@
 [![Linux](https://img.shields.io/badge/Linux-Coming%20Soon-f5a623?style=for-the-badge&logo=linux&logoColor=white)](#linux)
 [![Demo](https://img.shields.io/badge/Live%20Demo-Online-7c3aed?style=for-the-badge)](https://optimasn.tail8cc524.ts.net/login)
 
-### [Download for Windows](https://github.com/SINOBI-Melloflex/Optima-SN/releases/latest/download/OptimaSN-Setup-2.0.1.exe)  |  [View Live Demo](https://optimasn.tail8cc524.ts.net/login)  |  [Check Your License](#license-and-activation)
+### [Download for Windows](https://github.com/SINOBI-Melloflex/Optima-SN/releases/latest/download/OptimaSN-Setup-2.0.1.exe)  |  [View Live Demo](https://optimasn.tail8cc524.ts.net/login)  |  [Check Your License](https://sinobi-melloflex.github.io/Optima-SN-License/check/)
 
 *Stock, sales, warranty, customer and vendor accounts, owner investment and cash, in one system on your own computer.*
 
@@ -200,7 +200,7 @@ Your data, license and backups are never touched by an update.
 
 OptimaSN runs with a license key from your supplier. Enter it on the activation page the first time you open the app. The license is checked online, and the app keeps working for up to 7 days if the internet is down.
 
-- Check your license: [License Check page](#license-and-activation)
+- Check your license: [License Check page](https://sinobi-melloflex.github.io/Optima-SN-License/check/)
 - Renew or extend: contact your supplier
 
 ---
@@ -326,7 +326,7 @@ For technical support, project inquiries, feature discussions or collaboration, 
 
 Created with dedication by **SD SIFAT**
 
-[Download for Windows](https://github.com/SINOBI-Melloflex/Optima-SN/releases/latest/download/OptimaSN-Setup-2.0.1.exe) | Linux (coming soon) | [Live Demo](https://optimasn.tail8cc524.ts.net/login) | [License Check](#license-and-activation)
+[Download for Windows](https://github.com/SINOBI-Melloflex/Optima-SN/releases/latest/download/OptimaSN-Setup-2.0.1.exe) | Linux (coming soon) | [Live Demo](https://optimasn.tail8cc524.ts.net/login) | [License Check](https://sinobi-melloflex.github.io/Optima-SN-License/check/)
 
 (c) OptimaSN. All Rights Reserved.
 
